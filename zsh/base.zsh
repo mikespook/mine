@@ -43,6 +43,12 @@ bindkey '^[OF' end-of-line
 bindkey '^[[3~' delete-char
 bindkey '^[[1;5C' forward-word
 bindkey '^[[1;5D' backward-word
+# Keypad in application mode
+bindkey '^[OM' accept-line
+bindkey -s '^[Oo' '/'
+bindkey -s '^[Oj' '*'
+bindkey -s '^[Om' '-'
+bindkey -s '^[Ok' '+'
 
 # Terminal title: user@host: dir, or the running command
 autoload -Uz add-zsh-hook
