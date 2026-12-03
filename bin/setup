@@ -10,7 +10,10 @@ if [ -f $f ]; then
 fi
 echo ". $m/etc/bashrc ##mikespook" >> $f
 
-ln -s $m/config/i3 $HOME/.config/i3
-ln -s $m/config/i3status/ $HOME/.config/i3status
+ln -sfn $m/sway $HOME/.config/sway
+ln -sfn $m/kanshi $HOME/.config/kanshi
+ln -sfn $m/waybar $HOME/.config/waybar
+mkdir -p $HOME/.config/environment.d
+ln -sfn $m/environment.d/fcitx5.conf $HOME/.config/environment.d/fcitx5.conf
 
 
