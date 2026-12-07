@@ -10,6 +10,7 @@ if [ -f $f ]; then
 fi
 echo ". $m/etc/bashrc ##mikespook" >> $f
 
+ln -sfn $m/zshrc $HOME/.zshrc
 ln -sfn $m/sway $HOME/.config/sway
 ln -sfn $m/kanshi $HOME/.config/kanshi
 ln -sfn $m/waybar $HOME/.config/waybar
